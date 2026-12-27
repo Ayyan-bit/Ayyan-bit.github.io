@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ayyanbit.openroadracer",
+        "sha256_cert_fingerprints": ["47:77:B6:D2:BE:69:B3:9B:5A:7C:51:B7:CE:69:A5:C2:1C:A7:25:D8:6F:FC:3A:16:FB:39:B5:8D:1A:B9:94:27"]
+      }
+    }]
